@@ -1,0 +1,509 @@
+/* =================================
+   1. GENERAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f8ff;
+    color: #222;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+.section {
+    padding: 5rem 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.section-heading h2 {
+    font-size: 2.2rem;
+    color: #1976d2;
+}
+
+.section-subtitle {
+    color: #1976d2;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 0.15rem;
+    margin-bottom: 0.5rem;
+}
+
+
+/* =================================
+   2. HEADER AND NAVBAR
+================================= */
+
+.header {
+    background-color: white;
+    box-shadow: 0 0.15rem 0.6rem rgba(0, 0, 0, 0.08);
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 1.2rem 8%;
+}
+
+.logo {
+    color: #1976d2;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+
+    list-style: none;
+}
+
+.nav-links a {
+    color: #333;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #1976d2;
+}
+
+
+/* =================================
+   3. HERO SECTION
+================================= */
+
+.hero {
+    min-height: 85vh;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 3rem;
+    padding: 5rem 8%;
+}
+
+.hero-content {
+    max-width: 38rem;
+}
+
+.welcome {
+    color: #1976d2;
+    font-size: 0.9rem;
+    font-weight: bold;
+    letter-spacing: 0.15rem;
+    margin-bottom: 1.2rem;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 5vw, 3.8rem);
+    margin-bottom: 0.8rem;
+}
+
+.hero h1 span {
+    color: #1976d2;
+}
+
+.hero h2 {
+    font-size: 1.35rem;
+    color: #555;
+    margin-bottom: 1.2rem;
+}
+
+.hero-description {
+    color: #666;
+    font-size: 1.05rem;
+    margin-bottom: 2rem;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #1976d2;
+    color: white;
+
+    padding: 0.8rem 1.8rem;
+    border-radius: 0.5rem;
+
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #125ca5;
+    transform: translateY(-0.2rem);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #1976d2;
+    border: 0.1rem solid #1976d2;
+}
+
+.btn-outline:hover {
+    background-color: #1976d2;
+    color: white;
+}
+
+
+/* =================================
+   4. PROFILE IMAGE
+================================= */
+
+.hero-image img {
+    width: clamp(13rem, 25vw, 19rem);
+    aspect-ratio: 1 / 1;
+
+    object-fit: cover;
+    border-radius: 50%;
+    border: 0.4rem solid white;
+
+    box-shadow: 0 0.4rem 1.5rem rgba(0, 0, 0, 0.15);
+}
+
+
+/* =================================
+   5. ABOUT SECTION
+================================= */
+
+.about {
+    background-color: white;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 48rem;
+    margin: auto;
+}
+
+.about-content p {
+    color: #666;
+    font-size: 1.1rem;
+}
+
+
+/* =================================
+   6. SKILLS SECTION
+================================= */
+
+.skills {
+    text-align: center;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.skill-card {
+    background-color: white;
+
+    flex: 1 1 11rem;
+    max-width: 14rem;
+
+    padding: 1.8rem 1rem;
+    border-radius: 0.8rem;
+
+    box-shadow: 0 0.2rem 0.8rem rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.skill-card h3 {
+    color: #1976d2;
+    font-size: 1.2rem;
+    margin-bottom: 0.4rem;
+}
+
+.skill-card p {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.skill-card:hover {
+    transform: translateY(-0.4rem);
+    box-shadow: 0 0.5rem 1.2rem rgba(0, 0, 0, 0.12);
+}
+
+
+/* =================================
+   7. PROJECTS SECTION - CSS GRID
+================================= */
+
+.projects {
+    background-color: white;
+}
+
+.project-container {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 1.8rem;
+}
+
+.project-card {
+    background-color: #f5f8ff;
+
+    padding: 2rem;
+    border-radius: 0.8rem;
+
+    border-bottom: 0.25rem solid #1976d2;
+
+    box-shadow: 0 0.2rem 0.8rem rgba(0, 0, 0, 0.07);
+
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-0.4rem);
+    box-shadow: 0 0.5rem 1.2rem rgba(0, 0, 0, 0.12);
+}
+
+.project-number {
+    color: #1976d2;
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 0.8rem;
+}
+
+.project-card h3 {
+    color: #222;
+    font-size: 1.25rem;
+    margin-bottom: 0.8rem;
+}
+
+.project-card p {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 1.2rem;
+}
+
+.project-tech {
+    color: #1976d2;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+
+/* =================================
+   8. CONTACT SECTION
+================================= */
+
+.contact {
+    text-align: center;
+}
+
+.contact-text {
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.social-links a {
+    color: #1976d2;
+    border: 0.1rem solid #1976d2;
+
+    padding: 0.7rem 1.6rem;
+    border-radius: 0.5rem;
+
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.social-links a:hover {
+    background-color: #1976d2;
+    color: white;
+}
+
+
+/* =================================
+   9. FOOTER
+================================= */
+
+.footer {
+    background-color: #1976d2;
+    color: white;
+
+    text-align: center;
+    padding: 1.3rem;
+}
+
+
+/* =================================
+   10. TABLET RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 1.2rem 5%;
+    }
+
+    .nav-links {
+        gap: 1rem;
+    }
+
+    .hero {
+        padding: 4rem 5%;
+    }
+
+    .section {
+        padding: 4rem 5%;
+    }
+
+    .project-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =================================
+   11. MOBILE RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.8rem 1.2rem;
+    }
+
+    .nav-links a {
+        font-size: 0.9rem;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+
+        padding: 3.5rem 6%;
+        min-height: auto;
+    }
+
+    .hero-image img {
+        width: 13rem;
+    }
+
+    .hero h1 {
+        font-size: 2.4rem;
+    }
+
+    .hero h2 {
+        font-size: 1.1rem;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .section {
+        padding: 3.5rem 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 1.8rem;
+    }
+
+    .skills-container {
+        gap: 1rem;
+    }
+
+    .skill-card {
+        flex: 1 1 40%;
+        max-width: none;
+    }
+
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        padding: 1.5rem;
+    }
+
+}
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navigation hover effect */
+nav a {
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #1976d2;
+}
+
+/* Project card hover effect */
+.project-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Image styling */
+img {
+    max-width: 100%;
+}
+
+/* Button hover effect */
+button,
+.btn {
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover,
+.btn:hover {
+    opacity: 0.85;
+}
